@@ -1,0 +1,4 @@
+02dac4ee8f25e40992b0cf6ec842700bf486032bc1a7928028aeddc87d4385b7  relaydag-v0.1.0-linux-amd64.tar.gz
+21aedea4a7cc171c742bcf2ce9eae2bbafca587e6739d51d2af10c8e99552ab2  relaydag-v0.1.0-linux-arm64.tar.gz
+2b19b26b033d223a9390cbfae93b3c53671caf92190bb7d586c7ec35c9c27c37  relaydag-v0.1.0-darwin-amd64.tar.gz
+258175a208f3066b9d4f545e9d73dcb8bf8226a057e042cc82dd9da70e6a2c30  relaydag-v0.1.0-darwin-arm64.tar.gz
