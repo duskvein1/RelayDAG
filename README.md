@@ -13,12 +13,17 @@ Download and extract the archive for your machine. Use `linux` or `darwin` (macO
 From the extracted directory:
 
 ```sh
+# Preview the schedule without executing commands.
 ./relaydag -plan quickstart.json
+
+# Execute the tasks and save successful results.
 ./relaydag -state demo.state quickstart.json
+
+# Resume using the same checkpoint.
 ./relaydag -state demo.state quickstart.json
 ```
 
-The first run prints the operating system and CPU architecture. The report task waits for both checks to finish. Running it again with the same checkpoint prints:
+The first execution prints the operating system and CPU architecture. The report task waits for both checks to finish. Running it again with the same checkpoint prints:
 
 ```text
 checkpoint: 3/3 tasks already complete
