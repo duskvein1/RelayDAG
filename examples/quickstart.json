@@ -1,0 +1,8 @@
+{
+  "capacity": 2,
+  "tasks": [
+    {"id": "platform", "slots": 1, "cost": 2, "command": ["uname", "-s"]},
+    {"id": "architecture", "slots": 1, "cost": 1, "command": ["uname", "-m"]},
+    {"id": "report", "needs": ["platform", "architecture"], "slots": 1, "cost": 1, "command": ["printf", "Platform checks complete.\n"]}
+  ]
+}
